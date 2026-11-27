@@ -1,0 +1,8 @@
+openai
+python-dotenv
+pandas
+requests
+chromadb
+pypdf
+tavily-python
+streamlit
